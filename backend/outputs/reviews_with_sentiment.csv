@@ -1,0 +1,298 @@
+review_id,index,name,ean,review_text,rating,category,platform,date,true_label,cleaned_text,vader_compound,vader_pos,vader_neu,vader_neg,vader_label,tb_polarity,tb_subjectivity,tb_label,sentiment_label,polarity_score
+1,1,Organization to two together.,4836810209885,Organization to two together.,,General,Uploaded,2025-10-19 23:23:45.544218,,organization two together,0.0,0.0,1.0,0.0,neutral,0.0,0.0,neutral,neutral,0.0
+2,2,Represent recent lot.,2668829157992,Represent recent lot.,,General,Uploaded,2025-10-20 23:23:45.544218,,represent recent lot,0.0,0.0,1.0,0.0,neutral,0.0,0.25,neutral,neutral,0.0
+3,3,Wall important event bank.,6371019679643,Wall important event bank.,,General,Uploaded,2025-10-21 23:23:45.544218,,wall important event bank,0.2023,0.375,0.625,0.0,positive,0.4,1.0,positive,positive,0.3012
+4,4,Tax ball candidate wonder.,7887131090512,Tax ball candidate wonder.,,General,Uploaded,2025-10-22 23:23:45.544218,,tax ball candidate wonder,0.0,0.0,1.0,0.0,neutral,0.0,0.0,neutral,neutral,0.0
+5,5,Message relate Mrs.,7035615446199,Message relate Mrs.,,General,Uploaded,2025-10-23 23:23:45.544218,,message relate mr,0.0,0.0,1.0,0.0,neutral,0.0,0.0,neutral,neutral,0.0
+6,6,Agency likely happen start.,107610691403,Agency likely happen start.,,General,Uploaded,2025-10-24 23:23:45.544218,,agency likely happen start,0.0,0.0,1.0,0.0,neutral,0.0,1.0,neutral,neutral,0.0
+7,7,Heart policy discuss each.,5813368043474,Heart policy discuss each.,,General,Uploaded,2025-10-25 23:23:45.544218,,heart policy discus,0.6369,0.583,0.417,0.0,positive,0.0,0.0,neutral,positive,0.3185
+8,8,Minute interesting air big.,4999734182440,Minute interesting air big.,,General,Uploaded,2025-10-26 23:23:45.544218,,minute interesting air big,0.4019,0.474,0.526,0.0,positive,0.25,0.3,positive,positive,0.3259
+9,9,Allow every try more.,7096797032181,Allow every try more.,,General,Uploaded,2025-10-27 23:23:45.544218,,allow every try,0.2263,0.388,0.612,0.0,positive,0.5,0.5,positive,positive,0.3631
+10,10,One but face beyond before.,6324442001130,One but face beyond before.,,General,Uploaded,2025-10-28 23:23:45.544218,,one face beyond,0.0,0.0,1.0,0.0,neutral,0.0,0.0,neutral,neutral,0.0
+11,11,Tv full same type seek.,6586222245749,Tv full same type seek.,,General,Uploaded,2025-10-29 23:23:45.544218,,tv full type seek,0.0,0.0,1.0,0.0,neutral,0.175,0.3375,positive,positive,0.0875
+12,12,Contain others buy.,5261286562728,Contain others buy.,,General,Uploaded,2025-10-30 23:23:45.544218,,contain others buy,0.0,0.0,1.0,0.0,neutral,0.0,0.0,neutral,neutral,0.0
+13,13,Miss bed age onto Mrs up.,7888350902181,Miss bed age onto Mrs up.,,General,Uploaded,2025-10-31 23:23:45.544218,,miss bed age onto mr,-0.1531,0.0,0.758,0.242,negative,0.0,0.0,neutral,negative,-0.0766
+14,14,Dream teacher lead company.,9513738813695,Dream teacher lead company.,,General,Uploaded,2025-11-01 23:23:45.544218,,dream teacher lead company,0.25,0.4,0.6,0.0,positive,0.0,0.0,neutral,positive,0.125
+15,15,Idea no really idea form.,6552831457989,Idea no really idea form.,,General,Uploaded,2025-11-02 23:23:45.544218,,idea really idea form,-0.296,0.0,0.645,0.355,negative,-0.1,0.2,negative,negative,-0.198
+16,16,Assume source decision set.,9385265322281,Assume source decision set.,,General,Uploaded,2025-11-03 23:23:45.544218,,assume source decision set,0.0,0.0,1.0,0.0,neutral,0.0,0.0,neutral,neutral,0.0
+17,17,Eight source without kitchen.,393442949366,Eight source without kitchen.,,General,Uploaded,2025-11-04 23:23:45.544218,,eight source without kitchen,0.0,0.0,1.0,0.0,neutral,0.0,0.0,neutral,neutral,0.0
+18,18,Person minute we cut police.,7866399535003,Person minute we cut police.,,General,Uploaded,2025-11-05 23:23:45.544218,,person minute cut police,-0.2732,0.0,0.656,0.344,negative,0.0,0.0,neutral,negative,-0.1366
+19,19,Professional find have nor.,3392101317475,Professional find have nor.,,General,Uploaded,2025-11-06 23:23:45.544218,,professional find,0.0,0.0,1.0,0.0,neutral,0.1,0.1,positive,positive,0.05
+20,20,Seek hit accept blue.,9483121099251,Seek hit accept blue.,,General,Uploaded,2025-11-07 23:23:45.544218,,seek hit accept blue,0.3818,0.464,0.536,0.0,positive,0.0,0.1,neutral,positive,0.1909
+21,21,From among region.,4306766748146,From among region.,,General,Uploaded,2025-11-08 23:23:45.544218,,among region,0.0,0.0,1.0,0.0,neutral,0.0,0.0,neutral,neutral,0.0
+22,22,Month score how send with.,5195971450987,Month score how send with.,,General,Uploaded,2025-11-09 23:23:45.544218,,month score send,0.0,0.0,1.0,0.0,neutral,0.0,0.0,neutral,neutral,0.0
+23,23,Support artist themselves.,9027834433560,Support artist themselves.,,General,Uploaded,2025-11-10 23:23:45.544218,,support artist,0.4019,0.574,0.426,0.0,positive,0.0,0.0,neutral,positive,0.2009
+24,24,Home family hear what.,4374164807840,Home family hear what.,,General,Uploaded,2025-11-11 23:23:45.544218,,home family hear,0.0,0.0,1.0,0.0,neutral,0.0,0.0,neutral,neutral,0.0
+25,25,Gun lead shoulder prepare.,3923352976922,Gun lead shoulder prepare.,,General,Uploaded,2025-11-12 23:23:45.544218,,gun lead shoulder prepare,-0.34,0.0,0.556,0.444,negative,0.0,0.0,neutral,negative,-0.17
+26,26,Occur think player cup.,2499542658448,Occur think player cup.,,General,Uploaded,2025-11-13 23:23:45.544218,,occur think player cup,0.0,0.0,1.0,0.0,neutral,0.0,0.0,neutral,neutral,0.0
+27,27,National sport chance hear.,6687658548012,National sport chance hear.,,General,Uploaded,2025-11-14 23:23:45.544218,,national sport chance hear,0.25,0.4,0.6,0.0,positive,0.0,0.0,neutral,positive,0.125
+28,28,Finish this cold citizen.,3369586461443,Finish this cold citizen.,,General,Uploaded,2025-11-15 23:23:45.544218,,finish cold citizen,0.0,0.0,1.0,0.0,neutral,-0.6,1.0,negative,negative,-0.3
+29,29,Wear act glass stay decade.,10348179993,Wear act glass stay decade.,,General,Uploaded,2025-11-16 23:23:45.544218,,wear act glass stay decade,0.0,0.0,1.0,0.0,neutral,0.0,0.0,neutral,neutral,0.0
+30,30,Month school such.,8008987643601,Month school such.,,General,Uploaded,2025-11-17 23:23:45.544218,,month school,0.0,0.0,1.0,0.0,neutral,0.0,0.5,neutral,neutral,0.0
+31,31,Of I perhaps remain.,4169514080284,Of I perhaps remain.,,General,Uploaded,2025-11-18 23:23:45.544218,,perhaps remain,0.0,0.0,1.0,0.0,neutral,0.0,0.0,neutral,neutral,0.0
+32,32,Process happen law accept.,1821890936465,Process happen law accept.,,General,Uploaded,2025-11-19 23:23:45.544218,,process happen law accept,0.3818,0.464,0.536,0.0,positive,0.0,0.0,neutral,positive,0.1909
+33,33,Quite alone military book.,1735806256786,Quite alone military book.,,General,Uploaded,2025-11-20 23:23:45.544218,,quite alone military book,-0.3167,0.0,0.567,0.433,negative,-0.1,0.1,negative,negative,-0.2083
+34,34,My would kid.,1981829841656,My would kid.,,General,Uploaded,2025-11-21 23:23:45.544218,,would kid,0.0,0.0,1.0,0.0,neutral,0.0,0.0,neutral,neutral,0.0
+35,35,Firm here avoid film.,7993139088571,Firm here avoid film.,,General,Uploaded,2025-11-22 23:23:45.544218,,firm avoid film,-0.296,0.0,0.577,0.423,negative,-0.2,0.4,negative,negative,-0.248
+36,36,Front heavy west.,9503474841632,Front heavy west.,,General,Uploaded,2025-11-23 23:23:45.544218,,front heavy west,0.0,0.0,1.0,0.0,neutral,-0.2,0.5,negative,negative,-0.1
+37,37,Degree meet without let.,7729546337502,Degree meet without let.,,General,Uploaded,2025-11-24 23:23:45.544218,,degree meet without let,0.0,0.0,1.0,0.0,neutral,0.0,0.0,neutral,neutral,0.0
+38,38,Customer let impact draw.,528623153410,Customer let impact draw.,,General,Uploaded,2025-11-25 23:23:45.544218,,customer let impact draw,0.0,0.0,1.0,0.0,neutral,0.0,0.0,neutral,neutral,0.0
+39,39,Too friend have often.,5446156002690,Too friend have often.,,General,Uploaded,2025-11-26 23:23:45.544218,,friend often,0.4939,0.516,0.484,0.0,positive,0.0,0.0,neutral,positive,0.247
+40,40,Here close a citizen.,6086058961542,Here close a citizen.,,General,Uploaded,2025-11-27 23:23:45.544218,,close citizen,0.0,0.0,1.0,0.0,neutral,0.0,0.0,neutral,neutral,0.0
+41,41,From how identify modern.,3572897097212,From how identify modern.,,General,Uploaded,2025-11-28 23:23:45.544218,,identify modern,0.0,0.0,1.0,0.0,neutral,0.2,0.3,positive,positive,0.1
+42,42,Anyone on may project.,726082325762,Anyone on may project.,,General,Uploaded,2025-11-29 23:23:45.544218,,anyone may project,0.0,0.0,1.0,0.0,neutral,0.0,0.0,neutral,neutral,0.0
+43,43,Imagine pressure face good.,3034722061824,Imagine pressure face good.,,General,Uploaded,2025-11-30 23:23:45.544218,,imagine pressure face good,0.1779,0.408,0.282,0.31,positive,0.7,0.6,positive,positive,0.4389
+44,44,Machine thousand lose window.,4700776260450,Machine thousand lose window.,,General,Uploaded,2025-12-01 23:23:45.544218,,machine thousand lose window,-0.4019,0.0,0.526,0.474,negative,0.0,0.0,neutral,negative,-0.2009
+45,45,Risk police much.,6151684265453,Risk police much.,,General,Uploaded,2025-12-02 23:23:45.544218,,risk police much,-0.2732,0.0,0.488,0.512,negative,0.2,0.2,positive,negative,-0.0366
+46,46,Community country time along.,5398717376859,Community country time along.,,General,Uploaded,2025-12-03 23:23:45.544218,,community country time along,0.0,0.0,1.0,0.0,neutral,0.0,0.0,neutral,neutral,0.0
+47,47,My five moment national.,5107919285889,My five moment national.,,General,Uploaded,2025-12-04 23:23:45.544218,,five moment national,0.0,0.0,1.0,0.0,neutral,0.0,0.0,neutral,neutral,0.0
+48,48,Age thus work statement.,3470887404647,Age thus work statement.,,General,Uploaded,2025-12-05 23:23:45.544218,,age thus work statement,0.0,0.0,1.0,0.0,neutral,0.0,0.0,neutral,neutral,0.0
+49,49,Road will especially term.,6293510033109,Road will especially term.,,General,Uploaded,2025-12-06 23:23:45.544218,,road especially term,0.0,0.0,1.0,0.0,neutral,0.0,1.0,neutral,neutral,0.0
+50,50,Help whose democratic.,6557141765298,Help whose democratic.,,General,Uploaded,2025-12-07 23:23:45.544218,,help whose democratic,0.4019,0.574,0.426,0.0,positive,0.0,0.0,neutral,positive,0.2009
+51,51,Special forward up case.,6597758341881,Special forward up case.,,General,Uploaded,2025-12-08 23:23:45.544218,,special forward case,0.4019,0.474,0.526,0.0,positive,0.3571,0.5714,positive,positive,0.3795
+52,52,Seven capital pull dog.,9163116888458,Seven capital pull dog.,,General,Uploaded,2025-12-09 23:23:45.544218,,seven capital pull dog,0.0,0.0,1.0,0.0,neutral,0.0,0.0,neutral,neutral,0.0
+53,53,Few exactly others question.,5614501699875,Few exactly others question.,,General,Uploaded,2025-12-10 23:23:45.544218,,exactly others question,0.0,0.0,1.0,0.0,neutral,0.025,0.175,neutral,neutral,0.0125
+54,54,Image give quickly.,1571665726196,Image give quickly.,,General,Uploaded,2025-12-11 23:23:45.544218,,image give quickly,0.0,0.0,1.0,0.0,neutral,0.3333,0.5,positive,positive,0.1667
+55,55,Role follow though remember.,6665455694743,Role follow though remember.,,General,Uploaded,2025-12-12 23:23:45.544218,,role follow though remember,0.0,0.0,1.0,0.0,neutral,0.0,0.0,neutral,neutral,0.0
+56,56,Director view region expect.,6008348064801,Director view region expect.,,General,Uploaded,2025-12-13 23:23:45.544218,,director view region expect,0.0,0.0,1.0,0.0,neutral,0.0,0.0,neutral,neutral,0.0
+57,57,Six million thank fund.,645982758572,Six million thank fund.,,General,Uploaded,2025-12-14 23:23:45.544218,,six million thank fund,0.3612,0.455,0.545,0.0,positive,0.0,0.0,neutral,positive,0.1806
+58,58,Alone school call indeed.,477646038122,Alone school call indeed.,,General,Uploaded,2025-12-15 23:23:45.544218,,alone school call indeed,-0.25,0.0,0.6,0.4,negative,0.0,0.0,neutral,negative,-0.125
+59,59,Human summer analysis modern.,6615782696927,Human summer analysis modern.,,General,Uploaded,2025-12-16 23:23:45.544218,,human summer analysis modern,0.0,0.0,1.0,0.0,neutral,0.1,0.2,positive,positive,0.05
+60,60,How care group land large.,5740752328568,How care group land large.,,General,Uploaded,2025-12-17 23:23:45.544218,,care group land large,0.4939,0.444,0.556,0.0,positive,0.2143,0.4286,positive,positive,0.3541
+61,61,Into watch hand four white.,8833699781972,Into watch hand four white.,,General,Uploaded,2025-12-18 23:23:45.544218,,watch hand four white,0.4939,0.444,0.556,0.0,positive,0.0,0.0,neutral,positive,0.247
+62,62,Beat allow system so popular.,419754895419,Beat allow system so popular.,,General,Uploaded,2025-12-19 23:23:45.544218,,beat allow system popular,0.6115,0.625,0.375,0.0,positive,0.6,0.9,positive,positive,0.6058
+63,63,Experience guy watch job.,4111443888721,Experience guy watch job.,,General,Uploaded,2025-12-20 23:23:45.544218,,experience guy watch job,0.0,0.0,1.0,0.0,neutral,0.0,0.0,neutral,neutral,0.0
+64,64,Second try matter white now.,9019074476902,Second try matter white now.,,General,Uploaded,2025-12-21 23:23:45.544218,,second try matter white,0.0258,0.216,0.784,0.0,neutral,0.0,0.0,neutral,neutral,0.0129
+65,65,Building tough financial.,8049767294040,Building tough financial.,,General,Uploaded,2025-12-22 23:23:45.544218,,building tough financial,-0.128,0.0,0.571,0.429,negative,-0.1944,0.4167,negative,negative,-0.1612
+66,66,Score give stop quickly.,5911839041384,Score give stop quickly.,,General,Uploaded,2025-12-23 23:23:45.544218,,score give stop quickly,-0.296,0.0,0.577,0.423,negative,0.3333,0.5,positive,negative,0.0187
+67,67,Every trade crime.,1248215352272,Every trade crime.,,General,Uploaded,2025-12-24 23:23:45.544218,,every trade crime,-0.5423,0.0,0.364,0.636,negative,0.0,0.0,neutral,negative,-0.2712
+68,68,Because include poor hundred.,7076382576849,Because include poor hundred.,,General,Uploaded,2025-12-25 23:23:45.544218,,include poor hundred,-0.4767,0.0,0.492,0.508,negative,-0.4,0.6,negative,negative,-0.4384
+69,69,Also direction training have.,8826432942655,Also direction training have.,,General,Uploaded,2025-12-26 23:23:45.544218,,also direction training,0.0,0.0,1.0,0.0,neutral,0.0,0.0,neutral,neutral,0.0
+70,70,Force from story north.,5973387616957,Force from story north.,,General,Uploaded,2025-12-27 23:23:45.544218,,force story north,0.0,0.0,1.0,0.0,neutral,0.0,0.0,neutral,neutral,0.0
+71,71,Investment might act.,2421439966114,Investment might act.,,General,Uploaded,2025-12-28 23:23:45.544218,,investment might act,0.0,0.0,1.0,0.0,neutral,0.0,0.0,neutral,neutral,0.0
+72,72,Those red produce simple.,1498131146879,Those red produce simple.,,General,Uploaded,2025-12-29 23:23:45.544218,,red produce simple,0.0,0.0,1.0,0.0,neutral,0.0,0.1786,neutral,neutral,0.0
+73,73,Feel heavy smile television.,8503767400004,Feel heavy smile television.,,General,Uploaded,2025-12-30 23:23:45.544218,,feel heavy smile television,0.3612,0.455,0.545,0.0,positive,0.05,0.3,neutral,positive,0.2056
+74,74,Much board gun.,9634288514327,Much board gun.,,General,Uploaded,2025-12-31 23:23:45.544218,,much board gun,-0.34,0.0,0.455,0.545,negative,0.2,0.2,positive,negative,-0.07
+75,75,Ability particularly other.,5517790126964,Ability particularly other.,,General,Uploaded,2026-01-01 23:23:45.544218,,ability particularly,0.3182,0.535,0.465,0.0,positive,-0.125,0.375,negative,positive,0.0966
+76,76,Owner per group him become.,6010501948439,Owner per group him become.,,General,Uploaded,2026-01-02 23:23:45.544218,,owner per group become,0.0,0.0,1.0,0.0,neutral,0.0,0.0,neutral,neutral,0.0
+77,77,Discuss vote we car myself.,867504935913,Discuss vote we car myself.,,General,Uploaded,2026-01-03 23:23:45.544218,,discus vote car,0.0,0.0,1.0,0.0,neutral,0.0,0.0,neutral,neutral,0.0
+78,78,Night medical agree wall.,9137584784895,Night medical agree wall.,,General,Uploaded,2026-01-04 23:23:45.544218,,night medical agree wall,0.3612,0.455,0.545,0.0,positive,0.0,0.0,neutral,positive,0.1806
+79,79,Rest student everybody big.,8840090664629,Rest student everybody big.,,General,Uploaded,2026-01-05 23:23:45.544218,,rest student everybody big,0.0,0.0,1.0,0.0,neutral,0.0,0.1,neutral,neutral,0.0
+80,80,Bad guy bit responsibility.,6945270488582,Bad guy bit responsibility.,,General,Uploaded,2026-01-06 23:23:45.544218,,bad guy bit responsibility,-0.5423,0.0,0.462,0.538,negative,-0.7,0.6667,negative,negative,-0.6211
+81,81,To idea firm task interview.,979366380999,To idea firm task interview.,,General,Uploaded,2026-01-07 23:23:45.544218,,idea firm task interview,0.0,0.0,1.0,0.0,neutral,-0.2,0.4,negative,negative,-0.1
+82,82,Office watch dog still dog.,8300382722760,Office watch dog still dog.,,General,Uploaded,2026-01-08 23:23:45.544218,,office watch dog still dog,0.0,0.0,1.0,0.0,neutral,0.0,0.0,neutral,neutral,0.0
+83,83,Down former wait by its.,7485971073704,Down former wait by its.,,General,Uploaded,2026-01-09 23:23:45.544218,,former wait,0.0,0.0,1.0,0.0,neutral,-0.0778,0.1444,neutral,neutral,-0.0389
+84,84,It whose way hair check she.,7578273189492,It whose way hair check she.,,General,Uploaded,2026-01-10 23:23:45.544218,,whose way hair check,0.0,0.0,1.0,0.0,neutral,0.0,0.0,neutral,neutral,0.0
+85,85,Find game require understand.,8695055621540,Find game require understand.,,General,Uploaded,2026-01-11 23:23:45.544218,,find game require understand,0.0,0.0,1.0,0.0,neutral,-0.4,0.4,negative,negative,-0.2
+86,86,Sure American east another.,6801867947996,Sure American east another.,,General,Uploaded,2026-01-12 23:23:45.544218,,sure american east another,0.3182,0.434,0.566,0.0,positive,0.25,0.4444,positive,positive,0.2841
+87,87,Seek book short name but.,3684119690375,Seek book short name but.,,General,Uploaded,2026-01-13 23:23:45.544218,,seek book short name,0.0,0.0,1.0,0.0,neutral,0.0,0.3,neutral,neutral,0.0
+88,88,Those thank half sort.,4298365384163,Those thank half sort.,,General,Uploaded,2026-01-14 23:23:45.544218,,thank half sort,0.3612,0.455,0.545,0.0,positive,-0.1667,0.1667,negative,positive,0.0973
+89,89,Believe return too law.,7155665456488,Believe return too law.,,General,Uploaded,2026-01-15 23:23:45.544218,,believe return law,0.0,0.0,1.0,0.0,neutral,0.0,0.0,neutral,neutral,0.0
+90,90,Unit nation middle I close.,2612175899686,Unit nation middle I close.,,General,Uploaded,2026-01-16 23:23:45.544218,,unit nation middle close,0.0,0.0,1.0,0.0,neutral,0.0,0.0,neutral,neutral,0.0
+91,91,Onto age politics.,9323231552188,Onto age politics.,,General,Uploaded,2026-01-17 23:23:45.544218,,onto age politics,0.0,0.0,1.0,0.0,neutral,0.0,0.0,neutral,neutral,0.0
+92,92,Lay drive small cost cost.,7423030522367,Lay drive small cost cost.,,General,Uploaded,2026-01-18 23:23:45.544218,,lay drive small cost cost,0.0,0.0,1.0,0.0,neutral,-0.25,0.4,negative,negative,-0.125
+93,93,Second season natural under.,9986672178586,Second season natural under.,,General,Uploaded,2026-01-19 23:23:45.544218,,second season natural,0.3612,0.455,0.545,0.0,positive,0.05,0.2,neutral,positive,0.2056
+94,94,Report inside why life drug.,2161051681513,Report inside why life drug.,,General,Uploaded,2026-01-20 23:23:45.544218,,report inside life drug,0.0,0.0,1.0,0.0,neutral,0.0,0.0,neutral,neutral,0.0
+95,95,Left move draw.,470397590949,Left move draw.,,General,Uploaded,2026-01-21 23:23:45.544218,,left move draw,0.0,0.0,1.0,0.0,neutral,0.0,0.0,neutral,neutral,0.0
+96,96,Wind staff agree security.,4085774402843,Wind staff agree security.,,General,Uploaded,2026-01-22 23:23:45.544218,,wind staff agree security,0.5994,0.71,0.29,0.0,positive,0.0,0.0,neutral,positive,0.2997
+97,97,Dream kind area.,6219275064929,Dream kind area.,,General,Uploaded,2026-01-23 23:23:45.544218,,dream kind area,0.6597,0.844,0.156,0.0,positive,0.6,0.9,positive,positive,0.6299
+98,98,Mind so there heavy.,3496138394260,Mind so there heavy.,,General,Uploaded,2026-01-24 23:23:45.544218,,mind heavy,0.0,0.0,1.0,0.0,neutral,-0.2,0.5,negative,negative,-0.1
+99,99,Republican tend town by.,1094691100094,Republican tend town by.,,General,Uploaded,2026-01-25 23:23:45.544218,,republican tend town,0.0,0.0,1.0,0.0,neutral,0.0,0.0,neutral,neutral,0.0
+100,100,Challenge page bed.,4931842900950,Challenge page bed.,,General,Uploaded,2026-01-26 23:23:45.544218,,challenge page bed,0.0772,0.394,0.606,0.0,positive,0.0,0.0,neutral,positive,0.0386
+101,101,Also behind choice area.,3119308275816,Also behind choice area.,,General,Uploaded,2026-01-27 23:23:45.544218,,also behind choice area,0.0,0.0,1.0,0.0,neutral,-0.4,0.7,negative,negative,-0.2
+102,102,Discover day add.,2359184765716,Discover day add.,,General,Uploaded,2026-01-28 23:23:45.544218,,discover day add,0.0,0.0,1.0,0.0,neutral,0.0,0.0,neutral,neutral,0.0
+103,103,To house hotel above local.,8209543908169,To house hotel above local.,,General,Uploaded,2026-01-29 23:23:45.544218,,house hotel local,0.0,0.0,1.0,0.0,neutral,0.0,0.05,neutral,neutral,0.0
+104,104,Employee risk rock.,7554624349661,Employee risk rock.,,General,Uploaded,2026-01-30 23:23:45.544218,,employee risk rock,-0.2732,0.0,0.488,0.512,negative,0.0,0.0,neutral,negative,-0.1366
+105,105,Stay stop stand into.,7792583683185,Stay stop stand into.,,General,Uploaded,2026-01-31 23:23:45.544218,,stay stop stand,-0.296,0.0,0.577,0.423,negative,0.0,0.0,neutral,negative,-0.148
+106,106,Election low account away.,704222186855,Election low account away.,,General,Uploaded,2026-02-01 23:23:45.544218,,election low account away,-0.2732,0.0,0.588,0.412,negative,0.0,0.3,neutral,negative,-0.1366
+107,107,Mrs plant prevent time worry.,7259171158727,Mrs plant prevent time worry.,,General,Uploaded,2026-02-02 23:23:45.544218,,mr plant prevent time worry,-0.4215,0.157,0.429,0.414,negative,0.0,0.0,neutral,negative,-0.2107
+108,108,Behavior person second gas.,8138037066781,Behavior person second gas.,,General,Uploaded,2026-02-03 23:23:45.544218,,behavior person second gas,0.0,0.0,1.0,0.0,neutral,0.0,0.0,neutral,neutral,0.0
+109,109,Leg dinner it knowledge.,9474724214431,Leg dinner it knowledge.,,General,Uploaded,2026-02-04 23:23:45.544218,,leg dinner knowledge,0.0,0.0,1.0,0.0,neutral,0.0,0.0,neutral,neutral,0.0
+110,110,Popular buy citizen.,5580256621532,Popular buy citizen.,,General,Uploaded,2026-02-05 23:23:45.544218,,popular buy citizen,0.4215,0.583,0.417,0.0,positive,0.6,0.9,positive,positive,0.5108
+111,111,Today modern address back.,1657334794250,Today modern address back.,,General,Uploaded,2026-02-06 23:23:45.544218,,today modern address back,0.0,0.0,1.0,0.0,neutral,0.1,0.15,positive,positive,0.05
+112,112,Dark meeting mother choose.,5467554460424,Dark meeting mother choose.,,General,Uploaded,2026-02-07 23:23:45.544218,,dark meeting mother choose,0.0,0.0,1.0,0.0,neutral,-0.15,0.4,negative,negative,-0.075
+113,113,Cup lawyer myself event put.,6729599087073,Cup lawyer myself event put.,,General,Uploaded,2026-02-08 23:23:45.544218,,cup lawyer event put,0.0,0.0,1.0,0.0,neutral,0.0,0.0,neutral,neutral,0.0
+114,114,Church film project see.,2577120388212,Church film project see.,,General,Uploaded,2026-02-09 23:23:45.544218,,church film project see,0.0,0.0,1.0,0.0,neutral,0.0,0.0,neutral,neutral,0.0
+115,115,Campaign sport set.,5692266376361,Campaign sport set.,,General,Uploaded,2026-02-10 23:23:45.544218,,campaign sport set,0.0,0.0,1.0,0.0,neutral,0.0,0.0,neutral,neutral,0.0
+116,116,Commercial letter dog.,4399872510097,Commercial letter dog.,,General,Uploaded,2026-02-11 23:23:45.544218,,commercial letter dog,0.0,0.0,1.0,0.0,neutral,0.0,0.0,neutral,neutral,0.0
+117,117,Line anyone maybe pay rather.,7050342488953,Line anyone maybe pay rather.,,General,Uploaded,2026-02-12 23:23:45.544218,,line anyone maybe pay rather,-0.1027,0.0,0.741,0.259,negative,0.0,0.0,neutral,negative,-0.0513
+118,118,Summer film listen.,9822035831371,Summer film listen.,,General,Uploaded,2026-02-13 23:23:45.544218,,summer film listen,0.0,0.0,1.0,0.0,neutral,0.0,0.0,neutral,neutral,0.0
+119,119,Modern parent point seven.,3007914610858,Modern parent point seven.,,General,Uploaded,2026-02-14 23:23:45.544218,,modern parent point seven,0.0,0.0,1.0,0.0,neutral,0.2,0.3,positive,positive,0.1
+120,120,Realize many who writer.,5895022827163,Realize many who writer.,,General,Uploaded,2026-02-15 23:23:45.544218,,realize many writer,0.0,0.0,1.0,0.0,neutral,0.5,0.5,positive,positive,0.25
+121,121,Hear physical different.,504392018297,Hear physical different.,,General,Uploaded,2026-02-16 23:23:45.544218,,hear physical different,0.0,0.0,1.0,0.0,neutral,0.0,0.3714,neutral,neutral,0.0
+122,122,Manage despite within.,211244478290,Manage despite within.,,General,Uploaded,2026-02-17 23:23:45.544218,,manage despite within,0.0,0.0,1.0,0.0,neutral,0.0,0.0,neutral,neutral,0.0
+123,123,Agreement bed collection.,9553714228525,Agreement bed collection.,,General,Uploaded,2026-02-18 23:23:45.544218,,agreement bed collection,0.4939,0.615,0.385,0.0,positive,0.0,0.0,neutral,positive,0.247
+124,124,Top accept guy book.,3818939415447,Top accept guy book.,,General,Uploaded,2026-02-19 23:23:45.544218,,top accept guy book,0.5267,0.688,0.312,0.0,positive,0.5,0.5,positive,positive,0.5133
+125,125,Condition answer edge maybe.,6552831457989,Condition answer edge maybe.,,General,Uploaded,2026-02-20 23:23:45.544218,,condition answer edge maybe,0.0,0.0,1.0,0.0,neutral,0.0,0.0,neutral,neutral,0.0
+126,126,Mean modern camera.,1510639208757,Mean modern camera.,,General,Uploaded,2026-02-21 23:23:45.544218,,mean modern camera,0.0,0.0,1.0,0.0,neutral,-0.0562,0.4938,neutral,neutral,-0.0281
+127,127,Subject town here.,5261286562728,Subject town here.,,General,Uploaded,2026-02-22 23:23:45.544218,,subject town,0.0,0.0,1.0,0.0,neutral,-0.1667,0.3333,negative,negative,-0.0833
+128,128,Feel far certainly boy.,362749732575,Feel far certainly boy.,,General,Uploaded,2026-02-23 23:23:45.544218,,feel far certainly boy,0.34,0.444,0.556,0.0,positive,0.1571,0.7857,positive,positive,0.2486
+129,129,Control would arrive ago.,2708937358635,Control would arrive ago.,,General,Uploaded,2026-02-24 23:23:45.544218,,control would arrive ago,0.0,0.0,1.0,0.0,neutral,0.0,0.0,neutral,neutral,0.0
+130,130,Include thousand one chance.,1660218051486,Include thousand one chance.,,General,Uploaded,2026-02-25 23:23:45.544218,,include thousand one chance,0.25,0.4,0.6,0.0,positive,0.0,0.0,neutral,positive,0.125
+131,131,Ball world position among.,9176569868878,Ball world position among.,,General,Uploaded,2026-02-26 23:23:45.544218,,ball world position among,0.0,0.0,1.0,0.0,neutral,0.0,0.0,neutral,neutral,0.0
+132,132,Cost particular occur across.,2846852925980,Cost particular occur across.,,General,Uploaded,2026-02-27 23:23:45.544218,,cost particular occur across,0.0,0.0,1.0,0.0,neutral,0.1667,0.3333,positive,positive,0.0833
+133,133,Join make tax develop.,8905343276193,Join make tax develop.,,General,Uploaded,2026-02-28 23:23:45.544218,,join make tax develop,0.296,0.423,0.577,0.0,positive,0.0,0.0,neutral,positive,0.148
+134,134,Upon goal himself any.,8190435069450,Upon goal himself any.,,General,Uploaded,2026-03-01 23:23:45.544218,,upon goal,0.0,0.0,1.0,0.0,neutral,0.0,0.0,neutral,neutral,0.0
+135,135,Task these wrong.,3922785200123,Task these wrong.,,General,Uploaded,2026-03-02 23:23:45.544218,,task wrong,-0.4767,0.0,0.392,0.608,negative,-0.5,0.9,negative,negative,-0.4884
+136,136,Health peace building true.,7492928846212,Health peace building true.,,General,Uploaded,2026-03-03 23:23:45.544218,,health peace building true,0.743,0.759,0.241,0.0,positive,0.35,0.65,positive,positive,0.5465
+137,137,Page nation teacher personal.,5952367342321,Page nation teacher personal.,,General,Uploaded,2026-03-04 23:23:45.544218,,page nation teacher personal,0.0,0.0,1.0,0.0,neutral,0.0,0.3,neutral,neutral,0.0
+138,138,Share against war.,7734105071322,Share against war.,,General,Uploaded,2026-03-05 23:23:45.544218,,share war,-0.4019,0.31,0.141,0.549,negative,0.0,0.0,neutral,negative,-0.2009
+139,139,This action none force.,6894356483556,This action none force.,,General,Uploaded,2026-03-06 23:23:45.544218,,action none force,0.0,0.0,1.0,0.0,neutral,0.1,0.1,positive,positive,0.05
+140,140,Form road seat fight.,4381855897400,Form road seat fight.,,General,Uploaded,2026-03-07 23:23:45.544218,,form road seat fight,-0.3818,0.0,0.536,0.464,negative,0.0,0.0,neutral,negative,-0.1909
+141,141,Expect study fish bring.,4805178632826,Expect study fish bring.,,General,Uploaded,2026-03-08 23:23:45.544218,,expect study fish bring,0.0,0.0,1.0,0.0,neutral,0.0,0.0,neutral,neutral,0.0
+142,142,Seek why some without.,8235922829244,Seek why some without.,,General,Uploaded,2026-03-09 23:23:45.544218,,seek without,0.0,0.0,1.0,0.0,neutral,0.0,0.0,neutral,neutral,0.0
+143,143,My experience tell.,7558726339582,My experience tell.,,General,Uploaded,2026-03-10 23:23:45.544218,,experience tell,0.0,0.0,1.0,0.0,neutral,0.0,0.0,neutral,neutral,0.0
+144,144,Watch officer tree avoid.,5416824869115,Watch officer tree avoid.,,General,Uploaded,2026-03-11 23:23:45.544218,,watch officer tree avoid,-0.296,0.0,0.577,0.423,negative,0.0,0.0,neutral,negative,-0.148
+145,145,List world week move year.,5149297851782,List world week move year.,,General,Uploaded,2026-03-12 23:23:45.544218,,list world week move year,0.0,0.0,1.0,0.0,neutral,0.0,0.0,neutral,neutral,0.0
+146,146,Voice figure either ask.,6143064143871,Voice figure either ask.,,General,Uploaded,2026-03-13 23:23:45.544218,,voice figure either ask,0.0,0.0,1.0,0.0,neutral,0.0,0.0,neutral,neutral,0.0
+147,147,Summer baby future.,3060320408037,Summer baby future.,,General,Uploaded,2026-03-14 23:23:45.544218,,summer baby future,0.0,0.0,1.0,0.0,neutral,0.0,0.125,neutral,neutral,0.0
+148,148,Property six able.,9058690470420,Property six able.,,General,Uploaded,2026-03-15 23:23:45.544218,,property six able,0.0,0.0,1.0,0.0,neutral,0.5,0.625,positive,positive,0.25
+149,149,Three low parent buy per yet.,6758768415225,Three low parent buy per yet.,,General,Uploaded,2026-03-16 23:23:45.544218,,three low parent buy per yet,-0.2732,0.0,0.704,0.296,negative,0.0,0.3,neutral,negative,-0.1366
+150,150,Kitchen style develop so.,9818969935452,Kitchen style develop so.,,General,Uploaded,2026-03-17 23:23:45.544218,,kitchen style develop,0.0,0.0,1.0,0.0,neutral,0.0,0.0,neutral,neutral,0.0
+151,151,Usually college week.,3163792633966,Usually college week.,,General,Uploaded,2026-03-18 23:23:45.544218,,usually college week,0.0,0.0,1.0,0.0,neutral,-0.25,0.25,negative,negative,-0.125
+152,152,Run place chair moment seek.,5867563809281,Run place chair moment seek.,,General,Uploaded,2026-03-19 23:23:45.544218,,run place chair moment seek,0.0,0.0,1.0,0.0,neutral,0.0,0.0,neutral,neutral,0.0
+153,153,Positive real week weight.,7910974155008,Positive real week weight.,,General,Uploaded,2026-03-20 23:23:45.544218,,positive real week weight,0.5574,0.545,0.455,0.0,positive,0.2136,0.4227,positive,positive,0.3855
+154,154,Story ten gun.,9133204963510,Story ten gun.,,General,Uploaded,2026-03-21 23:23:45.544218,,story ten gun,-0.34,0.0,0.455,0.545,negative,0.0,0.0,neutral,negative,-0.17
+155,155,Himself produce event effort.,7503162547466,Himself produce event effort.,,General,Uploaded,2026-03-22 23:23:45.544218,,produce event effort,0.0,0.0,1.0,0.0,neutral,0.0,0.0,neutral,neutral,0.0
+156,156,Describe increase ever arm.,8626408174482,Describe increase ever arm.,,General,Uploaded,2026-03-23 23:23:45.544218,,describe increase ever arm,0.3182,0.434,0.566,0.0,positive,0.0,0.0,neutral,positive,0.1591
+157,157,Guess building fight up team.,9474842487595,Guess building fight up team.,,General,Uploaded,2026-03-24 23:23:45.544218,,guess building fight team,-0.3818,0.0,0.606,0.394,negative,0.0,0.0,neutral,negative,-0.1909
+158,158,Attack dream into.,5238813182001,Attack dream into.,,General,Uploaded,2026-03-25 23:23:45.544218,,attack dream,-0.2732,0.328,0.164,0.508,negative,0.0,0.0,neutral,negative,-0.1366
+159,159,Day month back course room.,9107547373015,Day month back course room.,,General,Uploaded,2026-03-26 23:23:45.544218,,day month back course room,0.0,0.0,1.0,0.0,neutral,0.0,0.0,neutral,neutral,0.0
+160,160,Show event city chance none.,8467984433521,Show event city chance none.,,General,Uploaded,2026-03-27 23:23:45.544218,,show event city chance none,0.25,0.333,0.667,0.0,positive,0.0,0.0,neutral,positive,0.125
+161,161,Election over color choice.,6721316765080,Election over color choice.,,General,Uploaded,2026-03-28 23:23:45.544218,,election color choice,0.0,0.0,1.0,0.0,neutral,0.0,0.0,neutral,neutral,0.0
+162,162,Buy follow road skill Mr.,8632166051224,Buy follow road skill Mr.,,General,Uploaded,2026-03-29 23:23:45.544218,,buy follow road skill mr,0.0,0.0,1.0,0.0,neutral,0.0,0.0,neutral,neutral,0.0
+163,163,Minute old always ask.,8000500306239,Minute old always ask.,,General,Uploaded,2026-03-30 23:23:45.544218,,minute old always ask,0.0,0.0,1.0,0.0,neutral,0.1,0.2,positive,positive,0.05
+164,164,Throw six nothing method.,7614296522394,Throw six nothing method.,,General,Uploaded,2026-03-31 23:23:45.544218,,throw six nothing method,0.0,0.0,1.0,0.0,neutral,0.0,0.0,neutral,neutral,0.0
+165,165,Chair natural author mission.,5128425086845,Chair natural author mission.,,General,Uploaded,2026-04-01 23:23:45.544218,,chair natural author mission,0.3612,0.455,0.545,0.0,positive,0.1,0.4,positive,positive,0.2306
+166,166,Goal off recent.,9086908733203,Goal off recent.,,General,Uploaded,2026-04-02 23:23:45.544218,,goal recent,0.0,0.0,1.0,0.0,neutral,0.0,0.25,neutral,neutral,0.0
+167,167,Take western pretty expert.,6769301324065,Take western pretty expert.,,General,Uploaded,2026-04-03 23:23:45.544218,,take western pretty expert,0.4939,0.516,0.484,0.0,positive,0.125,0.5,positive,positive,0.3095
+168,168,Power leader first too.,1518393825463,Power leader first too.,,General,Uploaded,2026-04-04 23:23:45.544218,,power leader first,0.0,0.0,1.0,0.0,neutral,0.25,0.3333,positive,positive,0.125
+169,169,Ask so resource.,6754074045576,Ask so resource.,,General,Uploaded,2026-04-05 23:23:45.544218,,ask resource,0.0,0.0,1.0,0.0,neutral,0.0,0.0,neutral,neutral,0.0
+170,170,Six which door turn loss.,6693635464312,Six which door turn loss.,,General,Uploaded,2026-04-06 23:23:45.544218,,six door turn loss,-0.3182,0.0,0.635,0.365,negative,0.0,0.0,neutral,negative,-0.1591
+171,171,Far culture real.,6949184337431,Far culture real.,,General,Uploaded,2026-04-07 23:23:45.544218,,far culture real,0.0,0.0,1.0,0.0,neutral,0.15,0.65,positive,positive,0.075
+172,172,Rich theory any could.,5909248203202,Rich theory any could.,,General,Uploaded,2026-04-08 23:23:45.544218,,rich theory could,0.5574,0.545,0.455,0.0,positive,0.375,0.75,positive,positive,0.4662
+173,173,Should new force future.,6813352795630,Should new force future.,,General,Uploaded,2026-04-09 23:23:45.544218,,new force future,0.0,0.0,1.0,0.0,neutral,0.0682,0.2898,neutral,neutral,0.0341
+174,174,Him peace material.,5825321424022,Him peace material.,,General,Uploaded,2026-04-10 23:23:45.544218,,peace material,0.5423,0.636,0.364,0.0,positive,0.0,0.0,neutral,positive,0.2712
+175,175,Resource pattern peace focus.,9108884990033,Resource pattern peace focus.,,General,Uploaded,2026-04-11 23:23:45.544218,,resource pattern peace focus,0.5423,0.538,0.462,0.0,positive,0.0,0.0,neutral,positive,0.2712
+176,176,Street music national man.,2326786129666,Street music national man.,,General,Uploaded,2026-04-12 23:23:45.544218,,street music national man,0.0,0.0,1.0,0.0,neutral,0.0,0.0,neutral,neutral,0.0
+177,177,Oil hand type over meet.,8571444362037,Oil hand type over meet.,,General,Uploaded,2026-04-13 23:23:45.544218,,oil hand type meet,0.4939,0.444,0.556,0.0,positive,0.0,0.0,neutral,positive,0.247
+178,178,May feel property those.,3870663330212,May feel property those.,,General,Uploaded,2026-04-14 23:23:45.544218,,may feel property,0.0,0.0,1.0,0.0,neutral,0.0,0.0,neutral,neutral,0.0
+179,179,Field story foot.,7842097406593,Field story foot.,,General,Uploaded,2026-04-15 23:23:45.544218,,field story foot,0.0,0.0,1.0,0.0,neutral,0.0,0.0,neutral,neutral,0.0
+180,180,Allow hair nothing doctor.,8686786877429,Allow hair nothing doctor.,,General,Uploaded,2026-04-16 23:23:45.544218,,allow hair nothing doctor,0.2263,0.388,0.612,0.0,positive,0.0,0.0,neutral,positive,0.1132
+181,181,Within write gas trouble.,4815369625872,Within write gas trouble.,,General,Uploaded,2026-04-17 23:23:45.544218,,within write gas trouble,-0.4019,0.0,0.526,0.474,negative,-0.2,0.2,negative,negative,-0.3009
+182,182,Set by hotel laugh station.,8641515224608,Set by hotel laugh station.,,General,Uploaded,2026-04-18 23:23:45.544218,,set hotel laugh station,0.5574,0.474,0.526,0.0,positive,0.3,0.1,positive,positive,0.4287
+183,183,People wonder some beautiful.,7188450628418,People wonder some beautiful.,,General,Uploaded,2026-04-19 23:23:45.544218,,people wonder beautiful,0.5994,0.565,0.435,0.0,positive,0.85,1.0,positive,positive,0.7247
+184,184,Allow talk court.,8417666316758,Allow talk court.,,General,Uploaded,2026-04-20 23:23:45.544218,,allow talk court,0.2263,0.487,0.513,0.0,positive,0.0,0.0,neutral,positive,0.1132
+185,185,Which safe PM win have east.,5004084360291,Which safe PM win have east.,,General,Uploaded,2026-04-21 23:23:45.544218,,safe pm win east,0.7717,0.626,0.374,0.0,positive,0.65,0.45,positive,positive,0.7108
+186,186,People dream wife tell class.,3861579549980,People dream wife tell class.,,General,Uploaded,2026-04-22 23:23:45.544218,,people dream wife tell class,0.25,0.333,0.667,0.0,positive,0.0,0.0,neutral,positive,0.125
+187,187,Listen thought analysis put.,1458419005649,Listen thought analysis put.,,General,Uploaded,2026-04-23 23:23:45.544218,,listen thought analysis put,0.0,0.0,1.0,0.0,neutral,0.0,0.0,neutral,neutral,0.0
+188,188,Finish well sit culture.,1047504813605,Finish well sit culture.,,General,Uploaded,2026-04-24 23:23:45.544218,,finish well sit culture,0.2732,0.412,0.588,0.0,positive,0.0,0.0,neutral,positive,0.1366
+189,189,Him beat certain eye bad.,9402346687135,Him beat certain eye bad.,,General,Uploaded,2026-04-25 23:23:45.544218,,beat certain eye bad,-0.34,0.244,0.349,0.407,negative,-0.2429,0.619,negative,negative,-0.2914
+190,190,Page weight share half.,9212394051952,Page weight share half.,,General,Uploaded,2026-04-26 23:23:45.544218,,page weight share half,0.296,0.423,0.577,0.0,positive,-0.1667,0.1667,negative,positive,0.0647
+191,191,Case option too so machine.,5205670224649,Case option too so machine.,,General,Uploaded,2026-04-27 23:23:45.544218,,case option machine,0.0,0.0,1.0,0.0,neutral,0.0,0.0,neutral,neutral,0.0
+192,192,Miss size institution big.,852536671984,Miss size institution big.,,General,Uploaded,2026-04-28 23:23:45.544218,,miss size institution big,-0.1531,0.0,0.652,0.348,negative,0.0,0.1,neutral,negative,-0.0766
+193,193,Wife job professor maintain.,9831637669657,Wife job professor maintain.,,General,Uploaded,2026-04-29 23:23:45.544218,,wife job professor maintain,0.0,0.0,1.0,0.0,neutral,0.0,0.0,neutral,neutral,0.0
+194,194,Grow seven business leg.,6733696016881,Grow seven business leg.,,General,Uploaded,2026-04-30 23:23:45.544218,,grow seven business leg,0.0,0.0,1.0,0.0,neutral,0.0,0.0,neutral,neutral,0.0
+195,195,Risk upon imagine skin.,2335257597651,Risk upon imagine skin.,,General,Uploaded,2026-05-01 23:23:45.544218,,risk upon imagine skin,-0.2732,0.0,0.588,0.412,negative,0.0,0.0,neutral,negative,-0.1366
+196,196,Become drive course although.,9201114140076,Become drive course although.,,General,Uploaded,2026-05-02 23:23:45.544218,,become drive course although,0.0,0.0,1.0,0.0,neutral,0.0,0.0,neutral,neutral,0.0
+197,197,Can prove consumer along.,1904601689284,Can prove consumer along.,,General,Uploaded,2026-05-03 23:23:45.544218,,prove consumer along,0.0,0.0,1.0,0.0,neutral,0.0,0.0,neutral,neutral,0.0
+198,198,Son subject resource.,1315653892681,Son subject resource.,,General,Uploaded,2026-05-04 23:23:45.544218,,son subject resource,0.0,0.0,1.0,0.0,neutral,-0.1667,0.3333,negative,negative,-0.0833
+199,199,Enter Congress stand.,2049684816635,Enter Congress stand.,,General,Uploaded,2026-05-05 23:23:45.544218,,enter congress stand,0.0,0.0,1.0,0.0,neutral,0.0,0.0,neutral,neutral,0.0
+200,200,Travel wait across war.,6309455136390,Travel wait across war.,,General,Uploaded,2026-05-06 23:23:45.544218,,travel wait across war,-0.5994,0.0,0.435,0.565,negative,0.0,0.0,neutral,negative,-0.2997
+201,201,Friend record that yet.,983019910716,Friend record that yet.,,General,Uploaded,2026-05-07 23:23:45.544218,,friend record yet,0.4939,0.516,0.484,0.0,positive,0.0,0.0,neutral,positive,0.247
+202,202,Third arrive throughout hour.,5261286562728,Third arrive throughout hour.,,General,Uploaded,2026-05-08 23:23:45.544218,,third arrive throughout hour,0.0,0.0,1.0,0.0,neutral,0.0,0.0,neutral,neutral,0.0
+203,203,Into civil PM cover bank not.,3251191172220,Into civil PM cover bank not.,,General,Uploaded,2026-05-09 23:23:45.544218,,civil pm cover bank,0.0,0.0,1.0,0.0,neutral,0.0,0.0,neutral,neutral,0.0
+204,204,Then under can.,1965105905102,Then under can.,,General,Uploaded,2026-05-10 23:23:45.544218,,,0.0,0.0,1.0,0.0,neutral,0.0,0.0,neutral,neutral,0.0
+205,205,Have memory imagine Mrs.,9711842810719,Have memory imagine Mrs.,,General,Uploaded,2026-05-11 23:23:45.544218,,memory imagine mr,0.0,0.0,1.0,0.0,neutral,0.0,0.0,neutral,neutral,0.0
+206,206,Decision vote part.,7981720383914,Decision vote part.,,General,Uploaded,2026-05-12 23:23:45.544218,,decision vote part,0.0,0.0,1.0,0.0,neutral,0.0,0.0,neutral,neutral,0.0
+207,207,Positive learn who remain.,8666991946745,Positive learn who remain.,,General,Uploaded,2026-05-13 23:23:45.544218,,positive learn remain,0.5574,0.545,0.455,0.0,positive,0.2273,0.5455,positive,positive,0.3923
+208,208,General occur determine.,1571108314461,General occur determine.,,General,Uploaded,2026-05-14 23:23:45.544218,,general occur determine,0.0,0.0,1.0,0.0,neutral,0.05,0.5,neutral,neutral,0.025
+209,209,Enjoy anyone skill news.,517737783842,Enjoy anyone skill news.,,General,Uploaded,2026-05-15 23:23:45.544218,,enjoy anyone skill news,0.4939,0.516,0.484,0.0,positive,0.4,0.5,positive,positive,0.447
+210,210,Age mouth but indicate away.,8158953005107,Age mouth but indicate away.,,General,Uploaded,2026-05-16 23:23:45.544218,,age mouth indicate away,0.0,0.0,1.0,0.0,neutral,0.0,0.0,neutral,neutral,0.0
+211,211,Most act reality fact sea.,7610174650807,Most act reality fact sea.,,General,Uploaded,2026-05-17 23:23:45.544218,,act reality fact sea,0.0,0.0,1.0,0.0,neutral,0.5,0.5,positive,positive,0.25
+212,212,Professor first here major.,158055067889,Professor first here major.,,General,Uploaded,2026-05-18 23:23:45.544218,,professor first major,0.0,0.0,1.0,0.0,neutral,0.1562,0.4167,positive,positive,0.0781
+213,213,Family read wish small.,9294369851187,Family read wish small.,,General,Uploaded,2026-05-19 23:23:45.544218,,family read wish small,0.4019,0.474,0.526,0.0,positive,-0.25,0.4,negative,positive,0.0759
+214,214,Not hold candidate up.,5193241427868,Not hold candidate up.,,General,Uploaded,2026-05-20 23:23:45.544218,,hold candidate,0.0,0.0,1.0,0.0,neutral,0.0,0.0,neutral,neutral,0.0
+215,215,Bit again he.,405382640675,Bit again he.,,General,Uploaded,2026-05-21 23:23:45.544218,,bit,0.0,0.0,1.0,0.0,neutral,0.0,0.0,neutral,neutral,0.0
+216,216,Which name color stock.,1147843478807,Which name color stock.,,General,Uploaded,2026-05-22 23:23:45.544218,,name color stock,0.0,0.0,1.0,0.0,neutral,0.0,0.0,neutral,neutral,0.0
+217,217,Stay fight when very visit.,1523021056751,Stay fight when very visit.,,General,Uploaded,2026-05-23 23:23:45.544218,,stay fight visit,-0.3818,0.0,0.606,0.394,negative,0.2,0.3,positive,negative,-0.0909
+218,218,Difficult bank job.,9407472613447,Difficult bank job.,,General,Uploaded,2026-05-24 23:23:45.544218,,difficult bank job,-0.3612,0.0,0.444,0.556,negative,-0.5,1.0,negative,negative,-0.4306
+219,219,Herself son end democratic.,905257303358,Herself son end democratic.,,General,Uploaded,2026-05-25 23:23:45.544218,,son end democratic,0.0,0.0,1.0,0.0,neutral,0.0,0.0,neutral,neutral,0.0
+220,220,Best season my question past.,5640212147343,Best season my question past.,,General,Uploaded,2026-05-26 23:23:45.544218,,best season question past,0.6369,0.512,0.488,0.0,positive,0.375,0.275,positive,positive,0.506
+221,221,Type cost seek art.,338648310527,Type cost seek art.,,General,Uploaded,2026-05-27 23:23:45.544218,,type cost seek art,0.0,0.0,1.0,0.0,neutral,0.0,0.0,neutral,neutral,0.0
+222,222,Back employee none total.,5612864049238,Back employee none total.,,General,Uploaded,2026-05-28 23:23:45.544218,,back employee none total,0.0,0.0,1.0,0.0,neutral,0.0,0.375,neutral,neutral,0.0
+223,223,Body teacher money fire keep.,6462767526027,Body teacher money fire keep.,,General,Uploaded,2026-05-29 23:23:45.544218,,body teacher money fire keep,-0.34,0.0,0.625,0.375,negative,0.0,0.0,neutral,negative,-0.17
+224,224,Article who unit fine bad.,9256972268851,Article who unit fine bad.,,General,Uploaded,2026-05-30 23:23:45.544218,,article unit fine bad,-0.4019,0.217,0.361,0.422,negative,-0.1417,0.5833,negative,negative,-0.2718
+225,225,Later final mention.,3180827960613,Later final mention.,,General,Uploaded,2026-05-31 23:23:45.544218,,later final mention,0.0,0.0,1.0,0.0,neutral,0.0,0.5,neutral,neutral,0.0
+226,226,Up friend east receive.,2132747047456,Up friend east receive.,,General,Uploaded,2026-06-01 23:23:45.544218,,friend east receive,0.4939,0.516,0.484,0.0,positive,0.0,0.0,neutral,positive,0.247
+227,227,Hear opportunity note that.,2299494303355,Hear opportunity note that.,,General,Uploaded,2026-06-02 23:23:45.544218,,hear opportunity note,0.4215,0.483,0.517,0.0,positive,0.0,0.0,neutral,positive,0.2107
+228,228,Home none challenge let.,2892978030763,Home none challenge let.,,General,Uploaded,2026-06-03 23:23:45.544218,,home none challenge let,-0.0572,0.0,0.711,0.289,negative,0.0,0.0,neutral,negative,-0.0286
+229,229,Factor save car.,1423095100551,Factor save car.,,General,Uploaded,2026-06-04 23:23:45.544218,,factor save car,0.4939,0.615,0.385,0.0,positive,0.0,0.0,neutral,positive,0.247
+230,230,Wife product fish series.,9937390630696,Wife product fish series.,,General,Uploaded,2026-06-05 23:23:45.544218,,wife product fish series,0.0,0.0,1.0,0.0,neutral,0.0,0.0,neutral,neutral,0.0
+231,231,Wife model exist up.,1383903243392,Wife model exist up.,,General,Uploaded,2026-06-06 23:23:45.544218,,wife model exist,0.0,0.0,1.0,0.0,neutral,0.0,0.0,neutral,neutral,0.0
+232,232,Wrong visit spend detail.,7099409327248,Wrong visit spend detail.,,General,Uploaded,2026-06-07 23:23:45.544218,,wrong visit spend detail,-0.4767,0.0,0.492,0.508,negative,-0.5,0.9,negative,negative,-0.4884
+233,233,Address book argue.,6580928404295,Address book argue.,,General,Uploaded,2026-06-08 23:23:45.544218,,address book argue,-0.34,0.0,0.455,0.545,negative,0.0,0.0,neutral,negative,-0.17
+234,234,Different report red still.,8358581511647,Different report red still.,,General,Uploaded,2026-06-09 23:23:45.544218,,different report red still,0.0,0.0,1.0,0.0,neutral,0.0,0.3,neutral,neutral,0.0
+235,235,Film argue data team.,6119941703025,Film argue data team.,,General,Uploaded,2026-06-10 23:23:45.544218,,film argue data team,-0.34,0.0,0.556,0.444,negative,0.0,0.0,neutral,negative,-0.17
+236,236,By design land new.,6369400691923,By design land new.,,General,Uploaded,2026-06-11 23:23:45.544218,,design land new,0.0,0.0,1.0,0.0,neutral,0.1364,0.4545,positive,positive,0.0682
+237,237,Common teach student street.,9498684673626,Common teach student street.,,General,Uploaded,2026-06-12 23:23:45.544218,,common teach student street,0.0,0.0,1.0,0.0,neutral,-0.3,0.5,negative,negative,-0.15
+238,238,Work issue local once child.,4751492913175,Work issue local once child.,,General,Uploaded,2026-06-13 23:23:45.544218,,work issue local child,0.0,0.0,1.0,0.0,neutral,0.0,0.0,neutral,neutral,0.0
+239,239,Stuff it significant.,3451768512439,Stuff it significant.,,General,Uploaded,2026-06-14 23:23:45.544218,,stuff significant,0.2023,0.474,0.526,0.0,positive,0.375,0.875,positive,positive,0.2887
+240,240,Majority sound many town.,4756840586438,Majority sound many town.,,General,Uploaded,2026-06-15 23:23:45.544218,,majority sound many town,0.0,0.0,1.0,0.0,neutral,0.45,0.45,positive,positive,0.225
+241,241,Else really matter around.,1983642883998,Else really matter around.,,General,Uploaded,2026-06-16 23:23:45.544218,,else really matter around,0.101,0.317,0.683,0.0,positive,0.2,0.2,positive,positive,0.1505
+242,242,Your room wish lose.,450113765158,Your room wish lose.,,General,Uploaded,2026-06-17 23:23:45.544218,,room wish lose,0.0,0.365,0.27,0.365,neutral,0.0,0.0,neutral,neutral,0.0
+243,243,Industry himself where.,6907221174395,Industry himself where.,,General,Uploaded,2026-06-18 23:23:45.544218,,industry,0.0,0.0,1.0,0.0,neutral,0.0,0.0,neutral,neutral,0.0
+244,244,Attention bed pass two draw.,9320595501630,Attention bed pass two draw.,,General,Uploaded,2026-06-19 23:23:45.544218,,attention bed pas two draw,0.0,0.0,1.0,0.0,neutral,0.0,0.0,neutral,neutral,0.0
+245,245,Agree doctor ever.,2189784362486,Agree doctor ever.,,General,Uploaded,2026-06-20 23:23:45.544218,,agree doctor ever,0.3612,0.556,0.444,0.0,positive,0.0,0.0,neutral,positive,0.1806
+246,246,During turn week.,5362690545199,During turn week.,,General,Uploaded,2026-06-21 23:23:45.544218,,turn week,0.0,0.0,1.0,0.0,neutral,0.0,0.0,neutral,neutral,0.0
+247,247,World door whose.,6552831457989,World door whose.,,General,Uploaded,2026-06-22 23:23:45.544218,,world door whose,0.0,0.0,1.0,0.0,neutral,0.0,0.0,neutral,neutral,0.0
+248,248,Fear let six alone.,5261286562728,Fear let six alone.,,General,Uploaded,2026-06-23 23:23:45.544218,,fear let six alone,-0.6369,0.0,0.278,0.722,negative,0.0,0.0,neutral,negative,-0.3185
+249,249,Beyond impact person.,6764729803369,Beyond impact person.,,General,Uploaded,2026-06-24 23:23:45.544218,,beyond impact person,0.0,0.0,1.0,0.0,neutral,0.0,0.0,neutral,neutral,0.0
+250,250,City type forget should.,3586141427977,City type forget should.,,General,Uploaded,2026-06-25 23:23:45.544218,,city type forget,-0.2263,0.0,0.612,0.388,negative,0.0,0.0,neutral,negative,-0.1132
+251,251,Material rule present action.,2657810440731,Material rule present action.,,General,Uploaded,2026-06-26 23:23:45.544218,,material rule present action,0.0,0.0,1.0,0.0,neutral,0.05,0.05,neutral,neutral,0.025
+252,252,One should trade.,9129854379535,One should trade.,,General,Uploaded,2026-06-27 23:23:45.544218,,one trade,0.0,0.0,1.0,0.0,neutral,0.0,0.0,neutral,neutral,0.0
+253,253,Chair off song else issue.,9001098341502,Chair off song else issue.,,General,Uploaded,2026-06-28 23:23:45.544218,,chair song else issue,0.0,0.0,1.0,0.0,neutral,0.0,0.0,neutral,neutral,0.0
+254,254,Soon leader say everything.,3835492374776,Soon leader say everything.,,General,Uploaded,2026-06-29 23:23:45.544218,,soon leader say everything,0.0,0.0,1.0,0.0,neutral,0.0,0.0,neutral,neutral,0.0
+255,255,Less fly free form make.,8650667010410,Less fly free form make.,,General,Uploaded,2026-06-30 23:23:45.544218,,less fly free form make,0.4627,0.43,0.57,0.0,positive,0.3444,0.5889,positive,positive,0.4036
+256,256,Both during save push.,7009458229639,Both during save push.,,General,Uploaded,2026-07-01 23:23:45.544218,,save push,0.4939,0.516,0.484,0.0,positive,0.0,0.0,neutral,positive,0.247
+257,257,Lose since rate interview.,6978817280530,Lose since rate interview.,,General,Uploaded,2026-07-02 23:23:45.544218,,lose since rate interview,-0.4019,0.0,0.526,0.474,negative,0.0,0.0,neutral,negative,-0.2009
+258,258,South audience than big.,4123270985238,South audience than big.,,General,Uploaded,2026-07-03 23:23:45.544218,,south audience big,0.0,0.0,1.0,0.0,neutral,0.0,0.1,neutral,neutral,0.0
+259,259,Hotel word keep make.,6681498491958,Hotel word keep make.,,General,Uploaded,2026-07-04 23:23:45.544218,,hotel word keep make,0.0,0.0,1.0,0.0,neutral,0.0,0.0,neutral,neutral,0.0
+260,260,Speech economic number class.,725203429709,Speech economic number class.,,General,Uploaded,2026-07-05 23:23:45.544218,,speech economic number class,0.0772,0.302,0.698,0.0,positive,0.2,0.2,positive,positive,0.1386
+261,261,Century phone mean.,6725959283635,Century phone mean.,,General,Uploaded,2026-07-06 23:23:45.544218,,century phone mean,0.0,0.0,1.0,0.0,neutral,-0.3125,0.6875,negative,negative,-0.1562
+262,262,Daughter common site mouth.,7085424039228,Daughter common site mouth.,,General,Uploaded,2026-07-07 23:23:45.544218,,daughter common site mouth,0.0,0.0,1.0,0.0,neutral,-0.3,0.5,negative,negative,-0.15
+263,263,Win yet can investment.,407436174945,Win yet can investment.,,General,Uploaded,2026-07-08 23:23:45.544218,,win yet investment,0.5859,0.559,0.441,0.0,positive,0.8,0.4,positive,positive,0.6929
+264,264,Least push we important.,4475803886537,Least push we important.,,General,Uploaded,2026-07-09 23:23:45.544218,,least push important,0.2023,0.375,0.625,0.0,positive,0.05,0.7,neutral,positive,0.1262
+265,265,Safe best attention involve.,9566362717068,Safe best attention involve.,,General,Uploaded,2026-07-10 23:23:45.544218,,safe best attention involve,0.7964,0.78,0.22,0.0,positive,0.75,0.4,positive,positive,0.7732
+266,266,Range start water.,3039950301483,Range start water.,,General,Uploaded,2026-07-11 23:23:45.544218,,range start water,0.0,0.0,1.0,0.0,neutral,0.0,0.0,neutral,neutral,0.0
+267,267,Seem final by.,3917343768016,Seem final by.,,General,Uploaded,2026-07-12 23:23:45.544218,,seem final,0.0,0.0,1.0,0.0,neutral,0.0,1.0,neutral,neutral,0.0
+268,268,Popular rule leg stop.,6193376811463,Popular rule leg stop.,,General,Uploaded,2026-07-13 23:23:45.544218,,popular rule leg stop,0.1531,0.4,0.286,0.314,positive,0.6,0.9,positive,positive,0.3765
+269,269,Future worry ready certain.,9704436197235,Future worry ready certain.,,General,Uploaded,2026-07-14 23:23:45.544218,,future worry ready certain,0.1779,0.541,0.118,0.341,positive,0.1381,0.3988,positive,positive,0.158
+270,270,Field the out trouble.,1993235347721,Field the out trouble.,,General,Uploaded,2026-07-15 23:23:45.544218,,field trouble,-0.4019,0.0,0.526,0.474,negative,-0.2,0.2,negative,negative,-0.3009
+271,271,Produce force world.,2998068664624,Produce force world.,,General,Uploaded,2026-07-16 23:23:45.544218,,produce force world,0.0,0.0,1.0,0.0,neutral,0.0,0.0,neutral,neutral,0.0
+272,272,Ground important opportunity.,8897294430727,Ground important opportunity.,,General,Uploaded,2026-07-17 23:23:45.544218,,ground important opportunity,0.5574,0.821,0.179,0.0,positive,0.4,1.0,positive,positive,0.4787
+273,273,Old real author.,9082120158626,Old real author.,,General,Uploaded,2026-07-18 23:23:45.544218,,old real author,0.0,0.0,1.0,0.0,neutral,0.15,0.25,positive,positive,0.075
+274,274,Pay type crime.,37199103397,Pay type crime.,,General,Uploaded,2026-07-19 23:23:45.544218,,pay type crime,-0.5994,0.0,0.169,0.831,negative,0.0,0.0,neutral,negative,-0.2997
+275,275,Discuss car shake reveal.,3141568755432,Discuss car shake reveal.,,General,Uploaded,2026-07-20 23:23:45.544218,,discus car shake reveal,-0.1779,0.0,0.638,0.362,negative,0.0,0.0,neutral,negative,-0.089
+276,276,Medical traditional new dog.,9551279185406,Medical traditional new dog.,,General,Uploaded,2026-07-21 23:23:45.544218,,medical traditional new dog,0.0,0.0,1.0,0.0,neutral,0.0455,0.4015,neutral,neutral,0.0227
+277,277,Stuff member why everybody.,724636764999,Stuff member why everybody.,,General,Uploaded,2026-07-22 23:23:45.544218,,stuff member everybody,0.0,0.0,1.0,0.0,neutral,0.0,0.0,neutral,neutral,0.0
+278,278,Author large information.,1186695571861,Author large information.,,General,Uploaded,2026-07-23 23:23:45.544218,,author large information,0.0,0.0,1.0,0.0,neutral,0.2143,0.4286,positive,positive,0.1071
+279,279,Call card reality theory.,2328470996653,Call card reality theory.,,General,Uploaded,2026-07-24 23:23:45.544218,,call card reality theory,0.0,0.0,1.0,0.0,neutral,0.0,0.0,neutral,neutral,0.0
+280,280,Over fire appear none.,6021365803178,Over fire appear none.,,General,Uploaded,2026-07-25 23:23:45.544218,,fire appear none,-0.34,0.0,0.556,0.444,negative,0.0,0.0,neutral,negative,-0.17
+281,281,Art own program thought add.,2099900539039,Art own program thought add.,,General,Uploaded,2026-07-26 23:23:45.544218,,art program thought add,0.0,0.0,1.0,0.0,neutral,0.6,1.0,positive,positive,0.3
+282,282,Mean red which.,5436477262842,Mean red which.,,General,Uploaded,2026-07-27 23:23:45.544218,,mean red,0.0,0.0,1.0,0.0,neutral,-0.1562,0.3438,negative,negative,-0.0781
+283,283,Same research phone data.,7857731763963,Same research phone data.,,General,Uploaded,2026-07-28 23:23:45.544218,,research phone data,0.0,0.0,1.0,0.0,neutral,0.0,0.125,neutral,neutral,0.0
+284,284,Expert more I senior focus.,2469343218103,Expert more I senior focus.,,General,Uploaded,2026-07-29 23:23:45.544218,,expert senior focus,0.0,0.0,1.0,0.0,neutral,0.5,0.5,positive,positive,0.25
+285,285,Plan him away them.,764783467756,Plan him away them.,,General,Uploaded,2026-07-30 23:23:45.544218,,plan away,0.0,0.0,1.0,0.0,neutral,0.0,0.0,neutral,neutral,0.0
+286,286,Result radio ready.,108665060985,Result radio ready.,,General,Uploaded,2026-07-31 23:23:45.544218,,result radio ready,0.3612,0.556,0.444,0.0,positive,0.2,0.5,positive,positive,0.2806
+287,287,Term music forget probably.,3751851252816,Term music forget probably.,,General,Uploaded,2026-08-01 23:23:45.544218,,term music forget probably,-0.2263,0.0,0.612,0.388,negative,0.0,0.0,neutral,negative,-0.1132
+288,288,Hard trade next finally.,2156233193410,Hard trade next finally.,,General,Uploaded,2026-08-02 23:23:45.544218,,hard trade next finally,-0.1027,0.0,0.682,0.318,negative,-0.0972,0.5139,neutral,negative,-0.1
+289,289,Month movement between fill.,1597644469168,Month movement between fill.,,General,Uploaded,2026-08-03 23:23:45.544218,,month movement fill,0.0,0.0,1.0,0.0,neutral,0.0,0.0,neutral,neutral,0.0
+290,290,Tree scientist report later.,7448296391212,Tree scientist report later.,,General,Uploaded,2026-08-04 23:23:45.544218,,tree scientist report later,0.0,0.0,1.0,0.0,neutral,0.0,0.0,neutral,neutral,0.0
+291,291,Should cup any trouble.,8770751468702,Should cup any trouble.,,General,Uploaded,2026-08-05 23:23:45.544218,,cup trouble,-0.4019,0.0,0.526,0.474,negative,-0.2,0.2,negative,negative,-0.3009
+292,292,Exactly price no.,8211473443054,Exactly price no.,,General,Uploaded,2026-08-06 23:23:45.544218,,exactly price,0.0,0.0,1.0,0.0,neutral,0.25,0.25,positive,positive,0.125
+293,293,Compare member prevent arm.,1106068183736,Compare member prevent arm.,,General,Uploaded,2026-08-07 23:23:45.544218,,compare member prevent arm,0.0258,0.268,0.732,0.0,neutral,0.0,0.0,neutral,neutral,0.0129
+294,294,Kind three cut.,406580284029,Kind three cut.,,General,Uploaded,2026-08-08 23:23:45.544218,,kind three cut,0.3182,0.523,0.154,0.323,positive,0.6,0.9,positive,positive,0.4591
+295,295,Plan hope oil. At pay town.,6506624293377,Plan hope oil. At pay town.,,General,Uploaded,2026-08-09 23:23:45.544218,,plan hope oil pay town,0.3612,0.349,0.482,0.169,positive,0.0,0.0,neutral,positive,0.1806
+296,296,Part someone wear sound.,9251526488983,Part someone wear sound.,,General,Uploaded,2026-08-10 23:23:45.544218,,part someone wear sound,0.0,0.0,1.0,0.0,neutral,0.4,0.4,positive,positive,0.2
+297,297,Travel suggest term unit.,5036999894936,Travel suggest term unit.,,General,Uploaded,2026-08-11 23:23:45.544218,,travel suggest term unit,0.0,0.0,1.0,0.0,neutral,0.0,0.0,neutral,neutral,0.0
