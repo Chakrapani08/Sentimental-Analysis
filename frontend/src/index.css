@@ -41,8 +41,9 @@
   --radius:    14px;
   --radius-lg: 20px;
   --radius-xl: 26px;
-  --ease-spring: cubic-bezier(0.34, 1.56, 0.64, 1);
+  --ease-spring: cubic-bezier(0.16, 1, 0.3, 1);
   --ease-out:    cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-bounce: cubic-bezier(0.34, 1.56, 0.64, 1);
 }
 
 /* ── Light Mode Design Tokens ───────────────────────────────────────── */
@@ -76,9 +77,21 @@
   --neg:     #e11d48;
 }
 
-/* ── Reset ──────────────────────────────────────────────────────────── */
-*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
-html { scroll-behavior: smooth; }
+/* =====================================================================
+   120FPS / 120HZ ULTRA-SMOOTH GPU HARDWARE ACCELERATION ENGINE
+   ===================================================================== */
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+  text-rendering: optimizeLegibility;
+  -webkit-tap-highlight-color: transparent;
+}
+
 body {
   background: var(--bg);
   color: var(--text);
@@ -86,8 +99,42 @@ body {
   font-size: 14px;
   line-height: 1.65;
   -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
   min-height: 100vh;
-  transition: background-color 0.35s ease, color 0.35s ease;
+  transition: background-color 0.3s var(--ease-out), color 0.3s var(--ease-out);
+  backface-visibility: hidden;
+  transform: translateZ(0);
+}
+
+/* GPU Hardware Composite Layer Promotion (Bypasses CPU Paint Bottlenecks) */
+.chart-card,
+.kpi-card,
+.drop-zone,
+.floating-theme-bar,
+.floating-theme-btn,
+.slide-toggle-container,
+.slide-toggle-btn,
+.chrome-tab,
+.sent-badge,
+.btn-primary,
+.btn-secondary,
+.btn-ghost,
+.custom-select-trigger,
+.custom-select-dropdown,
+.filter-input {
+  backface-visibility: hidden;
+  transform: translateZ(0);
+  will-change: transform, opacity;
+  contain: layout style paint;
+}
+
+/* Smooth 120Hz Touch & Scroll Inertia */
+.table-wrap,
+.chrome-tabs-row,
+.leetcode-editor-textarea,
+.custom-select-dropdown {
+  -webkit-overflow-scrolling: touch;
+  overscroll-behavior: contain;
 }
 
 /* Dynamic Liquid Ambient Scene Lighting */
