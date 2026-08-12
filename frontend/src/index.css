@@ -1189,16 +1189,227 @@ section { margin-bottom: 52px; }
 }
 
 /* =====================================================================
-   RESPONSIVE
+   RESPONSIVE DESIGN SYSTEM (MOBILE & TABLET OPTIMIZATIONS)
    ===================================================================== */
+
+/* Prevents unwanted side-scrolling on mobile devices */
+html, body {
+  overflow-x: hidden;
+  width: 100%;
+}
+
+@media (max-width: 960px) {
+  .sql-split-layout {
+    grid-template-columns: 1fr;
+    gap: 18px;
+  }
+}
+
 @media (max-width: 768px) {
-  .container { padding: 28px 16px 64px; }
-  .chart-grid { grid-template-columns: 1fr; }
-  .kpi-grid   { grid-template-columns: repeat(2, 1fr); }
-  .footer     { padding-left: 16px; padding-right: 16px; }
-  .chrome-tab-bar { padding-left: 12px; padding-right: 12px; }
+  .container {
+    padding: 20px 14px 84px;
+    width: 100%;
+  }
+
+  /* Header & Navigation */
+  .header {
+    padding: 16px 14px;
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+  .header-meta {
+    font-size: 0.75rem;
+  }
+
+  /* Chrome Tab Bar Touch Scroll */
+  .chrome-tab-bar {
+    padding-left: 8px;
+    padding-right: 8px;
+  }
+  .chrome-tabs-row {
+    scrollbar-width: none;
+    -ms-overflow-style: none;
+    -webkit-overflow-scrolling: touch;
+    gap: 4px;
+  }
+  .chrome-tabs-row::-webkit-scrollbar {
+    display: none;
+  }
+  .chrome-tab {
+    min-width: 100px;
+    max-width: 150px;
+    padding: 0 10px;
+    font-size: 0.78rem;
+    height: 34px;
+  }
+
+  /* Reposition Floating Theme / New Upload Bar for Mobile */
+  .floating-theme-bar {
+    top: auto;
+    bottom: 16px;
+    left: 50%;
+    right: auto;
+    transform: translateX(-50%);
+    flex-direction: row;
+    gap: 10px;
+    z-index: 1000;
+  }
+  .floating-theme-btn {
+    width: 44px;
+    height: 44px;
+    padding: 0 11px;
+    border-radius: 999px;
+  }
+  .floating-theme-bar:hover .floating-theme-btn,
+  .floating-theme-bar:focus-within .floating-theme-btn {
+    width: auto;
+    max-width: 150px;
+    padding: 0 14px;
+  }
+  .floating-theme-bar:hover .floating-theme-text,
+  .floating-theme-bar:focus-within .floating-theme-text {
+    max-width: 90px;
+    opacity: 1;
+    margin-left: 8px;
+  }
+
+  /* Grid Layouts */
+  .chart-grid {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+  .chart-card {
+    padding: 18px 14px;
+    border-radius: var(--radius-lg);
+  }
+  .chart-title {
+    font-size: 0.72rem;
+    margin-bottom: 14px;
+  }
+
+  /* Footer */
+  .footer {
+    flex-direction: column;
+    gap: 10px;
+    text-align: center;
+    padding: 20px 14px;
+  }
 }
-@media (max-width: 480px) {
-  .kpi-grid { grid-template-columns: 1fr; }
-  .slide-toggle-btn { padding: 8px 14px; font-size: 0.82rem; }
+
+@media (max-width: 640px) {
+  /* KPI Cards */
+  .kpi-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 10px;
+  }
+  .kpi-card {
+    padding: 14px 12px;
+    border-radius: var(--radius);
+  }
+  .kpi-label {
+    font-size: 0.65rem;
+    letter-spacing: 0.05em;
+    margin-bottom: 6px;
+  }
+  .kpi-value {
+    font-size: 1.35rem;
+  }
+  .kpi-sub {
+    font-size: 0.7rem;
+    margin-top: 4px;
+  }
+
+  /* Slide Toggle Capsule Switcher */
+  .slide-toggle-wrapper {
+    margin-bottom: 24px;
+  }
+  .slide-toggle-container {
+    width: 100%;
+    max-width: 360px;
+    padding: 4px;
+    gap: 4px;
+  }
+  .slide-toggle-btn {
+    flex: 1;
+    justify-content: center;
+    padding: 9px 12px;
+    font-size: 0.8rem;
+    gap: 6px;
+  }
+  .slide-toggle-btn svg {
+    width: 16px;
+    height: 16px;
+  }
+
+  /* Upload Page */
+  .upload-main {
+    padding: 20px 12px;
+  }
+  .upload-heading {
+    font-size: 1.35rem;
+  }
+  .upload-sub {
+    font-size: 0.8rem;
+    margin-bottom: 20px;
+  }
+  .drop-zone {
+    padding: 32px 16px;
+  }
+  .upload-actions {
+    flex-direction: column;
+    width: 100%;
+    gap: 10px;
+  }
+  .btn-primary, .btn-secondary, .btn-ghost {
+    width: 100%;
+    justify-content: center;
+  }
+
+  /* Filters & Inputs */
+  .filter-row {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 10px;
+  }
+  .filter-input, .custom-select-wrap {
+    width: 100%;
+    min-width: 100%;
+  }
+
+  /* Tables */
+  .table-wrap {
+    -webkit-overflow-scrolling: touch;
+    overflow-x: auto;
+    border-radius: var(--radius);
+  }
+  .data-table thead th, .data-table tbody td {
+    padding: 9px 10px;
+    font-size: 0.78rem;
+  }
+
+  /* Pagination */
+  .pagination {
+    flex-wrap: wrap;
+    gap: 6px;
+  }
+  .page-btn {
+    padding: 6px 12px;
+    font-size: 0.8rem;
+  }
+
+  /* SQL Explorer */
+  .leetcode-editor-wrap {
+    height: 140px;
+  }
+  .preset-query-btn {
+    font-size: 0.75rem;
+    padding: 6px 10px;
+  }
 }
+
+@media (max-width: 380px) {
+  .kpi-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
